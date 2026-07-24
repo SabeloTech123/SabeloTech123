@@ -28,9 +28,10 @@
 
 ## 🌟 Featured Projects
 
-1.
+1. CV Genie– AI Resume Builder
+Tech Stack: JavaScript, HTML, CSS, AI Integration
 2.
-3.
+
 
 ## 📫 Connect With Me
 
